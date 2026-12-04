@@ -1,55 +1,21 @@
-<div align="center">
-  <h1>📝 Personal Notes & Reminder App</h1>
-  <p><strong>A lightweight space to capture notes, organize tasks, and keep track of reminders.</strong></p>
-  <p><img src="https://img.shields.io/badge/Status-Planned-f59e0b?style=for-the-badge" alt="Status: Planned" /> <img src="https://img.shields.io/badge/Project-Learning%20Build-7c3aed?style=for-the-badge" alt="Learning project" /></p>
-</div>
+<div align="center"><h1>📝 Little List — Notes & Reminders</h1><p><strong>A lightweight local notes list with search, pins, completion, and reminder dates.</strong></p><p><img src="https://img.shields.io/badge/Status-Front--end%20MVP-dd8f3b?style=for-the-badge" alt="Front-end MVP"></p></div>
 
-> 🚧 **Status: Planned.** This repository currently documents the project brief; application code has not started yet. The proposed stack may change as the project is built.
+## Features
 
-## 🧭 Project overview
+- Create notes with a title, category, details, and optional reminder date
+- Search and filter open, completed, or pinned notes
+- Pin, complete, reopen, or delete notes
+- See upcoming reminders
+- Persist notes in browser `localStorage`
 
-A lightweight space to capture notes, organize tasks, and keep track of reminders. Use sample notes while developing and avoid storing private information in a public demo.
+## Tech stack
 
-## ✨ Planned features
+HTML, CSS, vanilla JavaScript, and browser `localStorage`.
 
-- Create and organize notes
-- Search or filter by title and tag
-- Add reminder dates to tasks
-- Mark items complete and review upcoming reminders
+## Run locally
 
-## 🧱 Proposed tech stack
+Open `index.html` in a modern browser. No package install is needed.
 
-| Area | Planned tools | Purpose |
-|---|---|---|
-| Front end | HTML · CSS · JavaScript · Bootstrap | Build a responsive, accessible interface |
-| Back end | Node.js · Express | Add application routes and business logic |
-| Database | MongoDB | Store demo records during the learning build |
-| Version control | Git · GitHub | Track progress and document changes |
+## Privacy note
 
-## 🎯 Learning goals
-
-Practice CRUD interactions, search, date handling, and persistent data flows.
-
-## 🗺️ Build roadmap
-
-- [ ] Confirm requirements and sketch the main screens
-- [ ] Build the responsive front-end experience
-- [ ] Add the server routes and data storage
-- [ ] Add validation, loading, empty, and error states
-- [ ] Add setup instructions and screenshots after implementation
-
-## 📸 Screenshots
-
-Screenshots will be added after the interface exists.
-
-## ▶️ Run locally
-
-Not available yet: this repository contains the plan only. Local setup steps will be added when implementation begins.
-
-## 🔎 Project note
-
-Use sample notes while developing and avoid storing private information in a public demo.
-
----
-
-<div align="center"><sub>Built as a full-stack web development learning project.</sub></div>
+This is a local learning demo, not a secure note vault or notification service. Do not use it to store passwords, financial information, or sensitive personal notes.
